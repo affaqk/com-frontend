@@ -1,0 +1,22 @@
+.nav-btn{
+  background-color: brown;
+  color: white;
+  width: 100px;
+  border-radius: 20px;
+}
+
+.nav-btn:hover{
+  background-color: rgb(107, 22, 22);
+  color: white;
+}
+
+.logo{
+  width: 100px;
+  height: 80px
+}
+
+.products img{
+  height: 200px;
+  width: 200px;
+  border-radius: 20px;
+}
