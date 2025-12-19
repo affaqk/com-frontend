@@ -4,6 +4,7 @@ import Navbar from "./Navbar.jsx"
 import "./App.css"
 import { Route, Routes } from "react-router-dom"
 import Contact from "./Contact.jsx"
+import Footer from "./Footer.jsx"
 
 const App = () => {
   return (
@@ -14,7 +15,7 @@ const App = () => {
         <Route path = "/about-us" element = {<About/>}/>
         <Route path = "/contact-us" element = {<Contact/>}/>
       </Routes>
-
+      <Footer/>
     </>
   )
 }
